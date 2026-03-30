@@ -14,7 +14,7 @@
   "author": "Max Chen <sigilsort@proton.me>",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.28.0",
     "viem": "^2.34.0",
     "zod": "^3.25.0"
   },
