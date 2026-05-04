@@ -15,7 +15,7 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
-    "viem": "^2.34.0",
+    "viem": "^2.48.8",
     "zod": "^3.25.0"
   },
   "devDependencies": {
